@@ -1,9 +1,11 @@
+Automated image reduction, with a sequence of [steps](#steps).
+
 ## Functions
 
 * [autoproc](#autoproc) - main function.
 
 ##autoproc
-<a name="autoproc" href="#autoproc">#</a> <b>autoproc</b>(<i>datadir='./', imdir='./imredux/', [start, stop, only, step, redo, nocrclean, nomastersky, quiet, rmifiles, customcat]</i>) [<>](code/reduction/auto/autoproc.py#L4 "Source")
+[<>](code/reduction/auto/autoproc.py#L4 "Source") **autoproc**(<i>datadir='./', imdir='./imredux/', [start, stop, only, step, redo, nocrclean, nomastersky, quiet, rmifiles, customcat]</i>)
 
 Fully-automated image reduction. Returns processed data in `imdir` folder.
 
