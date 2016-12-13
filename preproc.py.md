@@ -6,7 +6,7 @@ Collection of pre-processing functions for general use.
 * [mkmaster](#mkmaster) - make master calibration frames (bias, dark, flat).
 
 ##choose_calib
-<a name="choose_calib" href="#choose_calib">#</a> <b>choose\_calib</b>(<i>instrument, ftype, [workdir='./', cams=[0,1,2,3], auto=False, reject\_sat=True, amin=0.2, amax=0.8, save\_select=True, figsize=(8,5), noplot=False]</i>) [<>](code/reduction/preproc.py#L27 "Source")
+[<>](code/reduction/preproc.py#L27 "Source") **choose\_calib**(<i>instrument, ftype, [workdir='./', cams=[0,1,2,3], auto=False, reject\_sat=True, amin=0.2, amax=0.8, save\_select=True, figsize=(8,5), noplot=False]</i>)
 
 Either auto-select or display calibration images for user verification.
 
@@ -36,7 +36,7 @@ dict = choose_calib( instrument='ratir',
 
 
 ##choose_science 
-<a name="choose_science" href="#choose_science">#</a> <b>choose\_science</b>(<i>instrument, [workdir='./', targetdir='./', cams=[0,1,2,3], auto=False, save\_select=True, figsize=(10,10), calibrate=False, noplot=False]</i>) [<>](code/reduction/preproc.py#L474 "Source")
+[<>](code/reduction/preproc.py#L474 "Source") **choose\_science**(<i>instrument, [workdir='./', targetdir='./', cams=[0,1,2,3], auto=False, save\_select=True, figsize=(10,10), calibrate=False, noplot=False]</i>)
 
 Display science images for verification by user.
 
@@ -63,7 +63,7 @@ dict = choose_science( instrument='ratir',
 ```
 
 ##mkmaster 
-<a name="mkmaster" href="#mkmaster">#</a> <b> mkmaster </b>(<i>instrument, fn_dict, mtype, [fmin=5]</i>) [<>](code/reduction/preproc.py#L812 "Source")
+[<>](code/reduction/preproc.py#L812 "Source") **mkmaster**(<i>instrument, fn_dict, mtype, [fmin=5]</i>)
 
 Make master calibration frames (bias, dark, flat). Currently no outlier rejection other than median combine.
         
