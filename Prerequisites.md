@@ -21,3 +21,18 @@ Below is a full list of dependencies required for the pipeline to run.
 * [SCAMP](http://www.astromatic.net/software/scamp) - Astrometric calibration and photometric homogenisation
 * [SWarp](http://www.astromatic.net/software/swarp) - Image regridding and co-addition
 * [missFITS](http://www.astromatic.net/software/missfits) - FITS file management
+
+## Additional Dependencies
+
+* [CDSClient](http://cdsarc.u-strasbg.fr/doc/cdsclient.html) -  Query astronomical catalogues from the command line
+* [CLAPACK](http://www.netlib.org/clapack/) - f2c'ed version of LAPACK
+  * Required by SCAMP
+
+## Platform-specific Packages (Linux)
+
+* libatlas3gf-base, libatlas-headers
+  * Required by SExtractor, SCAMP
+* liblapack-dev
+  * Required by CLAPACK
+* libshp-dev, libfftw3-dev libplplot-dev 
+  * Required by SCAMP
