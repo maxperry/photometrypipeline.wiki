@@ -37,7 +37,7 @@ Below is a full list of dependencies required for the pipeline to run.
   * Required by SExtractor, SCAMP
 * [liblapack-dev](https://packages.debian.org/jessie/liblapack-dev)
   * Required by CLAPACK
-* [libshp-dev](https://packages.debian.org/jessie/libshp-dev), [libfftw3-dev](https://packages.debian.org/jessie/libfftw3-dev) [libplplot-dev](https://packages.debian.org/jessie/libplplot-dev)
+* [libshp-dev](https://packages.debian.org/jessie/libshp-dev), [libfftw3-dev](https://packages.debian.org/jessie/libfftw3-dev), [libplplot-dev](https://packages.debian.org/jessie/libplplot-dev)
   * Required by SCAMP
 * [libpng12-dev](https://packages.debian.org/jessie/libpng12-dev), [libfreetype6-dev](https://packages.debian.org/jessie/libfreetype6-dev), [libxft-dev](https://packages.debian.org/jessie/libxft-dev)
   * Required by matplotlib
