@@ -1,4 +1,3 @@
-## Getting Started
 If you are new to PhotoPipe see the [README]() file.
 
 ## Reference Documentation
