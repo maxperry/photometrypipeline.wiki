@@ -1,5 +1,11 @@
 Below is a full list of dependencies required for the pipeline to run.
 
+* [Installation Tools](#installation-tools)
+* [Python Packages](#python-packages)
+* [AstrOmatic Software](#astromatic-software)
+* [Additional Dependencies](#additional-dependencies)
+* [Platform-specific Packages (Linux/Debian)]()
+
 ## Installation Tools
 
 * [pip](https://pip.pypa.io/en/stable/installing/) - Python Package installer
@@ -28,8 +34,7 @@ Below is a full list of dependencies required for the pipeline to run.
 * [CLAPACK](http://www.netlib.org/clapack/) - f2c'ed version of LAPACK
   * Required by SCAMP
 
-## Platform-specific Packages (Linux)
-(Package names below are for `apt`.)
+## Platform-specific Packages (Linux/Debian)
 
 * [gfortran](https://packages.debian.org/jessie/gfortran), [libatlas-base-dev](https://packages.debian.org/jessie/libatlas-base-dev)
   * Required by numpy, scipy, AstrOmatic
