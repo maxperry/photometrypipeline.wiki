@@ -12,7 +12,7 @@ Below is a full list of dependencies required for the pipeline to run.
 * [numpy](http://www.numpy.org/) - Fundamental package for scientific computing with Python
 * [scipy](https://www.scipy.org/) - Open Source Library of Scientific Tools
 * [matplotlib](http://matplotlib.org/) - 2D plotting library 
-* [pyFITS](http://www.stsci.edu/institute/software_hardware/pyfits) - Convenience functions that allow the user to work with FITS data
+* [pyfits](http://www.stsci.edu/institute/software_hardware/pyfits) - Convenience functions that allow the user to work with FITS data
 * [astropy](http://www.astropy.org/)-  A core package for astronomy
 
 ## AstrOmatic Software
@@ -29,10 +29,17 @@ Below is a full list of dependencies required for the pipeline to run.
   * Required by SCAMP
 
 ## Platform-specific Packages (Linux)
+(package names below are for `apt`)
 
-* libatlas3gf-base, libatlas-headers
+* gfortran libatlas-base-dev
+  * Required by numpy, scipy, AstrOmatic
+* libatlas3gf-base libatlas-headers
   * Required by SExtractor, SCAMP
 * liblapack-dev
   * Required by CLAPACK
-* libshp-dev, libfftw3-dev libplplot-dev 
+* libshp-ded libfftw3-dev libplplot-dev 
   * Required by SCAMP
+* libpng12-dev libfreetype6-dev libxft-dev
+  * Required by matplotlib
+* python-tk
+  * Required by pyfits
