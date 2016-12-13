@@ -1,4 +1,4 @@
-Automated image reduction, with a sequence of [steps](#steps).
+Automated image reduction, performed in a sequence of [steps](#steps).
 
 ## Functions
 
