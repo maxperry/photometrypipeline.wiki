@@ -4,7 +4,7 @@ Below is a full list of dependencies required for the pipeline to run.
 * [Python Packages](#python-packages)
 * [AstrOmatic Software](#astromatic-software)
 * [Additional Dependencies](#additional-dependencies)
-* [Platform-specific Packages (Linux/Debian)]()
+* [Platform-specific Packages (Linux/Debian)](#platform-specific-packages-linuxdebian)
 
 ## Installation Tools
 
