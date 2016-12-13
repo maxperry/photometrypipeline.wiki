@@ -29,11 +29,11 @@ Below is a full list of dependencies required for the pipeline to run.
   * Required by SCAMP
 
 ## Platform-specific Packages (Linux)
-(package names below are for `apt`)
+(Package names below are for `apt`.)
 
-* gfortran libatlas-base-dev
+* `gfortran` `libatlas-base-dev`
   * Required by numpy, scipy, AstrOmatic
-* libatlas3gf-base libatlas-headers
+* `libatlas3gf-base` `libatlas-headers`
   * Required by SExtractor, SCAMP
 * liblapack-dev
   * Required by CLAPACK
