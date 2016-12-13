@@ -31,15 +31,15 @@ Below is a full list of dependencies required for the pipeline to run.
 ## Platform-specific Packages (Linux)
 (Package names below are for `apt`.)
 
-* `gfortran` `libatlas-base-dev`
+* [gfortran](https://packages.debian.org/jessie/gfortran), [libatlas-base-dev](https://packages.debian.org/jessie/libatlas-base-dev)
   * Required by numpy, scipy, AstrOmatic
-* `libatlas3gf-base` `libatlas-headers`
+* [libatlas3gf-base](https://packages.debian.org/jessie/libatlas3gf-base), libatlas-headers
   * Required by SExtractor, SCAMP
-* liblapack-dev
+* [liblapack-dev](https://packages.debian.org/jessie/liblapack-dev)
   * Required by CLAPACK
-* libshp-ded libfftw3-dev libplplot-dev 
+* [libshp-dev](https://packages.debian.org/jessie/libshp-dev), [libfftw3-dev](https://packages.debian.org/jessie/libfftw3-dev) [libplplot-dev](https://packages.debian.org/jessie/libplplot-dev)
   * Required by SCAMP
-* libpng12-dev libfreetype6-dev libxft-dev
+* [libpng12-dev](https://packages.debian.org/jessie/libpng12-dev), [libfreetype6-dev](https://packages.debian.org/jessie/libfreetype6-dev), [libxft-dev](https://packages.debian.org/jessie/libxft-dev)
   * Required by matplotlib
-* python-tk
+* [python-tk](https://packages.debian.org/jessie/python-tk)
   * Required by pyfits
