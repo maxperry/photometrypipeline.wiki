@@ -1,6 +1,6 @@
 Below is a list of all functions that are part of the reduction module, grouped by filename.
 
-* [preproc.py](#preproc.py) -  **pre-processing functions**.
+* [preproc.py](#preproc.py) -  **preprocessing functions**.
   * [choose_calib](#choose_calib) - calibration images visualization and selection.
   * [choose_science](#choose_science) - display science images for verification by user.
   * [mkmaster](#mkmaster) - make master calibration frames (bias, dark, flat).
