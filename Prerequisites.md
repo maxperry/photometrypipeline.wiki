@@ -17,7 +17,7 @@ Below is a full list of dependencies required for the pipeline to run.
 
 ## AstrOmatic Software
 
-* [SExtractor]()
-* [SCAMP]()
-* [SWarp]()
+* [SExtractor](http://www.astromatic.net/software/sextractor) - Source extraction
+* [SCAMP](http://www.astromatic.net/software/scamp) - Astrometric calibration and photometric homogenisation
+* [SWarp](http://www.astromatic.net/software/swarp) - Image regridding and co-addition
 * [missFITS](http://www.astromatic.net/software/missfits) - FITS file management
