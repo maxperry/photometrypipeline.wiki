@@ -64,3 +64,19 @@ While macOS already ships with Python, we recommend to get the current stable pr
  sudo port install cdsclient
  ```
 
+### Final Step: Clone the repository and create the configuration file
+
+1. Clone the repository
+
+ ```
+ git clone git@github.com:maxperry/photometrypipeline.git
+ ```
+
+2. Use the provided [make_config]() script to create a configuration file and set the paths to the AstrOmatic software, as well as other default parameters
+
+ ```
+ cd photometrypipeline
+ sh ./make_config.sh
+ ```
+
+ The configuration file will be saved to `photometrypipeline/photometrypipeline/reduction/auto/pipeautoproc.par` where the first component of the path is the repository's root directory. 
