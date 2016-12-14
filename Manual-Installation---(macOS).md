@@ -1,6 +1,6 @@
 Below are the step-by-step instructions for installing the pipeline on macOS (OS X), as an alternative to the package installation with `pip` or `python setup.py`.
 
-_The instructions below are also provided as an automated [bash script](), however [installation tools](#installation-tools) and [Python environment](#python-environment) are still two preliminary steps that are required._
+_The instructions below are also provided as an automated [bash script](), however preliminary steps 1. and 2. below are still **required**._
 
 ### 1. Installation tools
 
@@ -39,4 +39,6 @@ While macOS already ships with Python, we recommend to get the current stable pr
  pip install --user --no-deps astropy
  ```
 
-**Note**: It's recommended to set the `--user` flag to install the packages for the local user only. Alternatively, you can perform a [systemwide installation](https://www.scipy.org/install.html#install-systemwide-via-a-mac-package-manager) with MacPorts.
+**Note 1**: It's recommended to set the `--user` flag to install the packages for the local user only. Alternatively, you can perform a [systemwide installation](https://www.scipy.org/install.html#install-systemwide-via-a-mac-package-manager) with MacPorts.
+
+**Note 2**: The `--no-deps` flag is set to tell pip to not try to upgrade numpy when installing astropy.
