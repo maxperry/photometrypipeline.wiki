@@ -65,24 +65,19 @@ ___WARNING: compiling some dependencies will take several hours, see step 4.2.__
 
 ### 4. AstrOmatic Software
 
-1. If you haven't yet, ensure that MacPorts is up-to-date 
-
- `sudo port selfupdate`
-
-2. Install the [ATLAS](http://math-atlas.sourceforge.net/) library
-
- `sudo port install atlas +nofortran`
+We recommend to compile the software directly from source, in order to get the latest release.
  
- ___WARNING: this will take several hours, and is best done overnight.___
+1. SExtractor 
 
-2. Run the following list of commands to install the AstrOmatic software:
- ```sh
- sudo port install sextractor 
- sudo port install swarp
- sudo port install scamp
- sudo port install missfits
- sudo port install cdsclient
  ```
+ sudo apt-get install libatlas3gf-base libatlas-headers
+ sudo apt-get install sextractor
+ ```
+
+2. SWarp 
+
+ ```
+
 
 ### Final Step: Download the repository and create the configuration file
 
