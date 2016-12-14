@@ -6,7 +6,7 @@ _The instructions below are also provided as an automated [bash script](), howev
 2. [Python Environment](#python-environment)
 3. [Python Packages](#python-packages)
 4. [AstrOmatic Software](#astromatic-software)
-5. [Clone repo and Configure](#final-step-clone-the-repository-and-create-the-configuration-file) 
+5. [Download and Configure](#final-step-download-the-repository-and-create-the-configuration-file) 
 
 ### 1. Installation tools
 
@@ -70,18 +70,15 @@ While macOS already ships with Python, we recommend to get the current stable pr
  sudo port install cdsclient
  ```
 
-### Final Step: Clone the repository and create the configuration file
+### Final Step: Download the repository and create the configuration file
 
-1. Clone the repository
+1. [Download](https://github.com/maxperry/photometrypipeline/archive/master.zip) and unzip the repository into your desired location, then rename the unzipped directory to `photometrypipeline`
 
- ```
- git clone git@github.com:maxperry/photometrypipeline.git
- ```
+2. Open the terminal and `cd` into the unzipped directory
 
 2. Use the provided [make_config]() script to create a configuration file and set the paths to the AstrOmatic software, as well as other default parameters
 
  ```
- cd photometrypipeline
  sh ./make_config.sh
  ```
 
