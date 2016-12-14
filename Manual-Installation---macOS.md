@@ -12,6 +12,7 @@ The instructions below are also provided as an automated [bash script](), howeve
 
 2. [Install MacPorts](https://www.macports.org/install.php)
 
+
 ### Python Environment
 
 While macOS already ships with Python, we recommend to get the current stable production version from `brew`. Otherwise, please skip to step 3.
@@ -20,9 +21,9 @@ While macOS already ships with Python, we recommend to get the current stable pr
 
  `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
-2. To install Python, run `brew install python`
+2. To install Python, run `brew install python` 
 
-Finally, we need to install also `easy_install` and `pip`
+Finally, we need to install also `easy_install` and `pip`.
 
 3. To install `easy_install`, in the terminal run
  
