@@ -1,6 +1,6 @@
-Below are the step-by-step instructions for installing the pipeline on macOS (OS X), as an alternative to `pip` or `$ python setup.py`.
+Below are the step-by-step instructions for installing the pipeline on macOS (OS X), as an alternative to the package installation with `pip` or `python setup.py`.
 
-The instructions below are also provided as an automated [bash script](), however [installation tools](#installation-tools) and [Python environment](#python-environment) still need to be setup up first.
+_The instructions below are also provided as an automated [bash script](), however [installation tools](#installation-tools) and [Python environment](#python-environment) are still two preliminary steps that are required._
 
 ### Installation tools
 
@@ -15,20 +15,12 @@ The instructions below are also provided as an automated [bash script](), howeve
 
 ### Python Environment
 
-While macOS already ships with Python, we recommend to get the current stable production version from `brew`. Otherwise, please skip to step 3.
+While macOS already ships with Python, we recommend to get the current stable production version. This can be done with MacPorts. Otherwise, jump to step 3.
 
-1. To install `brew`, open a terminal and run
+1. In the terminal, run `sudo port selfupdate` to update MacPorts's list of Portfiles
+2. To install Python, run `sudo port install python27`
 
- `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+3. Finally, we need `pip` to install `astropy` and other Python packages. In the terminal, run `sudo easy_install pip`
 
-2. To install Python, run `brew install python` 
-
-Finally, we need to install also `easy_install` and `pip`.
-
-3. To install `easy_install`, in the terminal run
- 
- `curl https://bootstrap.pypa.io/ez_setup.py -o - | sudo python`
-
-4. To install `pip`, run `sudo easy_install pip`
-
-More information available [here](http://stackoverflow.com/a/17271838) and [here](http://stackoverflow.com/a/29188667).
+**Note:** If `easy_install` is not found, run
+ `curl https://bootstrap.pypa.io/ez_setup.py -o - | sudo python` and repeat the last step.
