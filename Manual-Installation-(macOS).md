@@ -2,6 +2,12 @@ Below are the step-by-step instructions for installing the pipeline on macOS (OS
 
 _The instructions below are also provided as an automated [bash script](), however preliminary steps 1. and 2. below are still **required**._
 
+1. [Installation Tools](#installation-tools)
+2. [Python Environment](#python-environment)
+3. [Python Packages](#python-packages)
+4. [AstrOmatic Software](#astromatic-software)
+5. [Clone repo and Configure](#final-step-clone-the-repository-and-create-the-configuration-file) 
+
 ### 1. Installation tools
 
 1. Download and Install [Xcode](https://itunes.apple.com/us/app/xcode/id497799835?mt=12) from the AppStore
