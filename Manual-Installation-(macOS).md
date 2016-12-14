@@ -8,6 +8,9 @@ _The instructions below are also provided as an automated [bash script](), howev
 4. [AstrOmatic Software](#astromatic-software)
 5. [Download and Configure](#final-step-download-the-repository-and-create-the-configuration-file) 
 
+___WARNING: compiling some dependencies will take several hours, see step 4.2.___
+  
+
 ### 1. Installation tools
 
 1. Download and Install [Xcode](https://itunes.apple.com/us/app/xcode/id497799835?mt=12) from the AppStore
