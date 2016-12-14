@@ -2,7 +2,7 @@ Below are the step-by-step instructions for installing the pipeline on macOS (OS
 
 _The instructions below are also provided as an automated [bash script](), however [installation tools](#installation-tools) and [Python environment](#python-environment) are still two preliminary steps that are required._
 
-### Installation tools
+### 1. Installation tools
 
 1. Download and Install [Xcode](https://itunes.apple.com/us/app/xcode/id497799835?mt=12) from the AppStore
 
@@ -13,7 +13,7 @@ _The instructions below are also provided as an automated [bash script](), howev
 2. [Install MacPorts](https://www.macports.org/install.php)
 
 
-### Python Environment
+### 2. Python Environment
 
 While macOS already ships with Python, we recommend to get the current stable production version. This can be done with MacPorts. Otherwise, jump to step 3.
 
@@ -22,5 +22,21 @@ While macOS already ships with Python, we recommend to get the current stable pr
 
 3. Finally, we need `pip` to install `astropy` and other Python packages. In the terminal, run `sudo easy_install pip`
 
-**Note:** If `easy_install` is not found, run
- `curl https://bootstrap.pypa.io/ez_setup.py -o - | sudo python` and repeat the last step.
+**Note:** If `easy_install` is not found, run `curl https://bootstrap.pypa.io/ez_setup.py -o - | sudo python` and repeat the last step.
+
+
+### 3. Python Packages
+
+1. Before installing the Python packages run the following command to upgrade `pip`
+
+ `python -m pip install --upgrade pip`
+
+2. Run the following list of commands to install all the required packages:
+
+ ```
+ pip install --user numpy scipy matplotlib
+ pip install --user pyfits
+ pip install --user --no-deps astropy
+ ```
+
+**Note**: It's recommended to set the `--user` flag to install the packages for the local user only. Alternatively, you can perform a [systemwide installation](https://www.scipy.org/install.html#install-systemwide-via-a-mac-package-manager) with MacPorts.
