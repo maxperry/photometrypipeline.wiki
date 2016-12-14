@@ -12,6 +12,7 @@ Below is a full list of dependencies required for the pipeline to run.
   * Required to install [AstrOmatic software](http://www.astromatic.net/software)
   * Requires also [Xcode and Xcode Developer Tools](https://guide.macports.org/#installing.xcode) 
 * [pip](https://pip.pypa.io/en/stable/installing/) - Python package manager
+  * Required to install `astropy` and other Python modules
 
 ## Python Packages
 
