@@ -27,7 +27,7 @@ While macOS already ships with Python, we recommend to get the current stable pr
 
 ### 3. Python Packages
 
-1. Before installing the Python packages run the following command to upgrade `pip`
+1. Before installing the Python packages, run the following command to upgrade `pip`
 
  `python -m pip install --upgrade pip`
 
@@ -41,4 +41,26 @@ While macOS already ships with Python, we recommend to get the current stable pr
 
 **Note 1**: It's recommended to set the `--user` flag to install the packages for the local user only. Alternatively, you can perform a [systemwide installation](https://www.scipy.org/install.html#install-systemwide-via-a-mac-package-manager) with MacPorts.
 
-**Note 2**: The `--no-deps` flag is set to tell pip to not try to upgrade numpy when installing astropy.
+**Note 2**: The `--no-deps` flag is set to tell pip to not upgrade numpy when installing astropy.
+
+### 4. AstrOmatic Software
+
+1. If you haven't yet, ensure that MacPorts is up-to-date 
+
+ `sudo port selfupdate`
+
+2. Install the [ATLAS](http://math-atlas.sourceforge.net/) library
+
+ `sudo port install atlas +nofortran`
+ 
+ ___WARNING: this will take several hours, and is best done overnight.___
+
+2. Run the following list of commands to install the AstrOmatic software:
+ ```sh
+ sudo port install sextractor 
+ sudo port install swarp
+ sudo port install scamp
+ sudo port install missfits
+ sudo port install cdsclient
+ ```
+
