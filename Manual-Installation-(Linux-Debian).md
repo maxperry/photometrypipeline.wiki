@@ -3,9 +3,9 @@ Below are the step-by-step instructions for installing the pipeline on Debian-ba
 _The instructions below are also provided as an automated [bash script]()_
 
 1. [Python Environment](#python-environment)
-3. [Python Packages](#python-packages)
-4. [AstrOmatic Software](#astromatic-software)
-5. [Download and Configure](#final-step-download-the-repository-and-create-the-configuration-file) 
+2. [Python Packages](#python-packages)
+3. [AstrOmatic Software](#astromatic-software)
+4. [Download and Configure](#final-step-download-the-repository-and-create-the-configuration-file) 
 
 ___WARNING: compiling some dependencies will take several hours, see step 4.2.___
   
@@ -135,6 +135,28 @@ We recommend to compile the software directly from source, in order to get the l
    sudo cp libcblaswr.a /usr/local/lib/
    sudo cp liblapack.a /usr/local/lib/
    ```
+
+6. **SCAMP**
+
+ ```
+ wget http://www.astromatic.net/download/scamp/scamp-2.0.4.tar.gz
+ tar -zxvf scamp-2.0.4.tar.gz
+ cd scamp-2.0.4
+ ./configure --with-atlas-incdir=/usr/include/atlas/
+ sudo make
+ sudo make install
+ ```
+
+7. **MissFITS**
+
+ ```
+ wget http://www.astromatic.net/download/missfits/missfits-2.8.0.tar.gz
+ tar -zxvf missfits-2.8.0.tar.gz
+ cd missfits-2.8.0
+ ./configure
+ sudo make
+ sudo make install
+ ```
 
 ### Final Step: Download the repository and create the configuration file
 
