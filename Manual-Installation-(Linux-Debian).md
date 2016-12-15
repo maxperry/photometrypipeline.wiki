@@ -67,12 +67,12 @@ ___WARNING: compiling some dependencies will take several hours, see step 4.2.__
 
 We recommend to compile the software directly from source, in order to get the latest release.
 
-1. Install dependencies
+1. **Install dependencies**
  ```
  sudo apt-get install libatlas3gf-base libatlas-headers libfftw3-dev liblapack-dev libplplot-dev libshp-dev
  ```
 
-2. SExtractor 
+2. **SExtractor** 
 
  ```
  wget http://www.astromatic.net/download/sextractor/sextractor-2.19.5.tar.gz
@@ -83,7 +83,7 @@ We recommend to compile the software directly from source, in order to get the l
  sudo make install
  ```
 
-2. SWarp 
+3. **SWarp** 
 
  ```
  wget http://www.astromatic.net/download/swarp/swarp-2.38.0.tar.gz
@@ -94,7 +94,7 @@ We recommend to compile the software directly from source, in order to get the l
  sudo make install
  ```
 
-3. CDSClient
+4. **CDSClient**
 
  ```
  wget http://cdsarc.u-strasbg.fr/ftp/pub/sw/cdsclient.tar.gz 
@@ -105,37 +105,37 @@ We recommend to compile the software directly from source, in order to get the l
  sudo make install
  ```
 
-4. CLAPACK (required by SCAMP)
+5. **CLAPACK** (required by SCAMP)
 
- Download and decompress the source
+ 1. Download and decompress the source
 
- ```
- wget http://www.netlib.org/clapack/clapack.tgz
- tar -zxvf clapack.tgz
- cd CLAPACK-3.2.1
- ```
+   ```
+   wget http://www.netlib.org/clapack/clapack.tgz
+   tar -zxvf clapack.tgz
+   cd CLAPACK-3.2.1
+   ```
  
- Rename make.inc.example to make.inc
+ 2. Rename make.inc.example to make.inc
 
- `mv make.inc.example make.inc`
+   `mv make.inc.example make.inc`
 
- Open the file and replace 
- `BLASLIB      = ../../blas$(PLAT).a`
-  with 
- `BLASLIB      = ../../libcblaswr.a -lcblas -latlas`
+ 3. Open the file and replace 
+   `BLASLIB      = ../../blas$(PLAT).a`
 
- or, run 
- `sed -i 's/blas$(PLAT).a/libcblaswr.a -lcblas -latlas/' make.inc`
+    with `BLASLIB      = ../../libcblaswr.a -lcblas -latlas`
 
- Run make and copy libraries to system folders	
+    or, run `sed -i 's/blas$(PLAT).a/libcblaswr.a -lcblas -latlas/' make.inc`
+
+ 4. Run make and copy libraries to system folders	
  
- ```
- make cblaswrap
- sudo make lapacklib
- mv lapack_LINUX.a liblapack.a
- sudo cp libcblaswr.a /usr/local/lib/
- sudo cp liblapack.a /usr/local/lib/
- ```
+   ```
+   make cblaswrap
+   sudo make lapacklib
+   mv lapack_LINUX.a liblapack.a
+   sudo cp libcblaswr.a /usr/local/lib/
+   sudo cp liblapack.a /usr/local/lib/
+   ```
+
 ### Final Step: Download the repository and create the configuration file
 
 1. [Download](https://github.com/maxperry/photometrypipeline/archive/master.zip) and unzip the repository into your desired location, then rename the unzipped directory to `photometrypipeline`
