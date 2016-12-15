@@ -66,26 +66,83 @@ ___WARNING: compiling some dependencies will take several hours, see step 4.2.__
 ### 4. AstrOmatic Software
 
 We recommend to compile the software directly from source, in order to get the latest release.
- 
-1. SExtractor 
+
+1. Install dependencies
+ ```
+ sudo apt-get install libatlas3gf-base libatlas-headers libfftw3-dev liblapack-dev libplplot-dev libshp-dev
+ ```
+
+2. SExtractor 
 
  ```
- sudo apt-get install libatlas3gf-base libatlas-headers
- sudo apt-get install sextractor
+ wget http://www.astromatic.net/download/sextractor/sextractor-2.19.5.tar.gz
+ tar -zxvf sextractor-2.19.5.tar.gz
+ cd sextractor-2.19.5
+ ./configure
+ make
+ sudo make install
  ```
 
 2. SWarp 
 
  ```
+ wget http://www.astromatic.net/download/swarp/swarp-2.38.0.tar.gz
+ tar -zxvf swarp-2.38.0.tar.gz
+ cd swarp-2.38.0
+ ./configure
+ make
+ sudo make install
+ ```
 
+3. CDSClient
 
+ ```
+ wget http://cdsarc.u-strasbg.fr/ftp/pub/sw/cdsclient.tar.gz 
+ tar -zxvf cdsclient.tar.gz 
+ cd cdsclient-3.83/ 
+ ./configure 
+ make 
+ sudo make install
+ ```
+
+4. CLAPACK (required by SCAMP)
+
+ Download and decompress the source
+
+ ```
+ wget http://www.netlib.org/clapack/clapack.tgz
+ tar -zxvf clapack.tgz
+ cd CLAPACK-3.2.1
+ ```
+ 
+ Rename make.inc.example to make.inc
+
+ `mv make.inc.example make.inc`
+
+ Open the file and replace 
+ `BLASLIB      = ../../blas$(PLAT).a`
+  with 
+ `BLASLIB      = ../../libcblaswr.a -lcblas -latlas`
+
+ or, run 
+ `sed -i 's/blas$(PLAT).a/libcblaswr.a -lcblas -latlas/' make.inc`
+
+ Run make and copy libraries to system folders	
+ 
+ ```
+ make cblaswrap
+ sudo make lapacklib
+ mv lapack_LINUX.a liblapack.a
+ sudo cp libcblaswr.a /usr/local/lib/
+ sudo cp liblapack.a /usr/local/lib/
+ ```
 ### Final Step: Download the repository and create the configuration file
 
 1. [Download](https://github.com/maxperry/photometrypipeline/archive/master.zip) and unzip the repository into your desired location, then rename the unzipped directory to `photometrypipeline`
 
 2. Open the terminal and `cd` into the unzipped directory
 
-2. Use the provided [make_config]() script to create a configuration file and set the paths to the AstrOmatic software, as well as other default parameters
+3. Use the provided [make_config]() script to create a configuration file and set the paths to the AstrOmatic software, as well as other default parameters
 
  ```
  sh ./make_config.sh
