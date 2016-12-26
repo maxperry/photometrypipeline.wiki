@@ -1,6 +1,29 @@
 Reduction steps called by [autoproc.py](https://github.com/maxperry/photometrypipeline/wiki/autoproc.py)
 
+## Pipeline Input Parameters
+The following structure is used to pass commonly used pipeline variables throughout each steps. See autoproc.py at [line 153](code/reduction/auto/autoproc_steps.py#L153) and [autopipedefaults](#autopipedefaults) for usage and definition.
+
+```python
+pipevar = { 'autoastrocommand':'autoastrometry', 
+            'getsedcommand':'get_SEDs', 
+            'sexcommand':'sex', 
+            'swarpcommand':'swarp', 
+            'rmifiles':0, 
+            'prefix':'', 
+            'datadir':'' , 
+            'imworkingdir':'', 
+            'overwrite':0 , 
+            'verbose':1,
+            'flatfail':'', 
+            'fullastrofail':'',
+            'pipeautopath':'',
+            'refdatapath':'', 
+            'defaultspath':'' 
+         }
+```
+
 ## Functions
+* [autopipedefaults](#autopipedefaults) - set commonly used variables to use throughout each step.
 * [autopipeprepare](#autopipeprepare) - update image headers and performs bias/dark subtraction.
 * [autopipeimflatten](#autopipeimflatten) - flatten data using flat with matching filter name.
 * [autopipemakesky](#autopipemakesky) - combine sky flats based on filter type (sigma clipping for sources).
@@ -33,12 +56,4 @@ Runs [pipeprepare](code/reduction/auto/autoproc_depend.py#L12) on every valid fi
 
 * `pipevar` **{dict}**: Input pipeline parameters (set in [autoproc.py](code/reduction/auto/autoproc_depend.py#L161)).
 
-####Example
-
-```python
-dict = choose_calib( instrument='ratir', 
-                     ftype='bias',
-                     workdir='./fits/bias/',
-                     cams =[0,1,2,3] )
-```
 **Note**: Call [mkmaster]() using resulting dictionary, or path to pickle file (if `save_select=True`).  
