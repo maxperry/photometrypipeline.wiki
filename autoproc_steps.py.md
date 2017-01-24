@@ -1,7 +1,7 @@
 Reduction steps called by [autoproc.py](https://github.com/maxperry/photometrypipeline/wiki/autoproc.py)
 
 ## Pipeline Input Parameters
-The following structure is used to pass commonly used pipeline variables throughout each steps. See autoproc.py at [line 153](https://github.com/maxperry/photometrypipeline/blob/master/photopipe/reduction/auto/autoproc_steps.py#L153) and [autopipedefaults](#autopipedefaults) for usage and definition.
+The following structure is used to pass commonly used pipeline variables throughout each steps. See autoproc.py at [line 153](https://github.com/maxperry/photometrypipeline/blob/master/photopipe/reduction/auto/autoproc.py#L153) and [autopipedefaults](#autopipedefaults) for usage and definition.
 
 ```python
 pipevar = { 'autoastrocommand':'autoastrometry', 
@@ -259,7 +259,7 @@ try:
   apd.findsexobj(outfl, 10.0, pipevar, pix=pixscl, aperture=20.0, wtimage=outwt, quiet=quiet)
 ```
 
- **NOTE**: `outfl` is the fits file coadded with the flux scale using SWarp (see [line 903](https://github.com/maxperry/photometrypipeline/blob/master/photopipe/reduction/auto/autoproc_steps.py#903)).
+ **NOTE**: `outfl` is the fits file coadded with the flux scale using SWarp (see [line 903](https://github.com/maxperry/photometrypipeline/blob/master/photopipe/reduction/auto/autoproc_steps.py#L903)).
 
 3. See autoproc_steps.py at [line 940](https://github.com/maxperry/photometrypipeline/blob/master/photopipe/reduction/auto/autoproc_steps.py#L940).
 
