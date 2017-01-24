@@ -199,7 +199,7 @@ Saved to `pipevar['imworkingdir']` with `a` prefix.
 
 ####Usage of [vlt_autoastrometry.py](code/reduction/auto/vlt_autoastrometry.py)
 
-See autoproc_depend.py at [line 541](https://github.com/maxperry/photometrypipeline/blob/master/photopipe/reduction/auto/autoproc_steps.py#L541), `pipevar['autoastrocommand']` is `vlt_autoastrometry.py` as defined in [pipeautoproc.par](code/reduction/auto/pipeautoproc.par).
+See autoproc_depend.py at [line 541](https://github.com/maxperry/photometrypipeline/blob/master/photopipe/reduction/auto/autoproc_depend.py#L541), `pipevar['autoastrocommand']` is `vlt_autoastrometry.py` as defined in [pipeautoproc.par](code/reduction/auto/pipeautoproc.par).
 
 ```python
 head = pf.getheader(file)
@@ -230,11 +230,11 @@ Saved to `pipevar['imworkingdir']` with `coadd` prefix as `.fits` and `.weight.f
 
 ####Dependencies
 
-SWarp, [get_SEDs.py](code/photometry/dependencies/get_SEDs.py), [autoproc_depend.calc_zpt](https://github.com/maxperry/photometrypipeline/wiki/autoproc_depend.py#calc_zpt), [autoproc_depend.findsexobj](https://github.com/maxperry/photometrypipeline/wiki/autoproc_depend.py#findsexobj) (SExtractor), [autoproc_depend.identify_matches](code/reduction/auto/autoproc_depend.py#L989).
+SWarp, [get_SEDs.py](code/photometry/dependencies/get_SEDs.py), [autoproc_depend.calc_zpt](https://github.com/maxperry/photometrypipeline/wiki/autoproc_depend.py#calc_zpt), [autoproc_depend.findsexobj](https://github.com/maxperry/photometrypipeline/wiki/autoproc_depend.py#findsexobj) (SExtractor), [autoproc_depend.identify_matches](https://github.com/maxperry/photometrypipeline/blob/master/photopipe/reduction/auto/autoproc_depend.py#L989).
 
 ####Usage of [autoproc_depend.findsexobj](https://github.com/maxperry/photometrypipeline/wiki/autoproc_depend.py#findsexobj)
 
-1. See autoproc_depend.py at [line 745](https://github.com/maxperry/photometrypipeline/blob/master/photopipe/reduction/auto/autoproc_steps.py#L745).
+1. See autoproc_depend.py at [line 745](https://github.com/maxperry/photometrypipeline/blob/master/photopipe/reduction/auto/autoproc_depend.py#L745).
 
  ```python
 for sfile in stacklist:
@@ -250,7 +250,7 @@ for sfile in stacklist:
  * `head['ASTRRMS1']` in (2.0e-4, 5.0e-6)
  * `head['ASTRRMS2']` in (2.0e-4, 5.0e-6)
 
-2. See autoproc_depend.py at [line 924](https://github.com/maxperry/photometrypipeline/blob/master/photopipe/reduction/auto/autoproc_steps.py#L924).
+2. See autoproc_depend.py at [line 924](https://github.com/maxperry/photometrypipeline/blob/master/photopipe/reduction/auto/autoproc_depend.py#L924).
 
  ```python
 head   = pf.getheader(outfl)
@@ -261,7 +261,7 @@ try:
 
  **NOTE**: `outfl` is the fits file coadded with the flux scale using SWarp (see [line 903](https://github.com/maxperry/photometrypipeline/blob/master/photopipe/reduction/auto/autoproc_steps.py#903)).
 
-3. See autoproc_depend.py at [line 930](https://github.com/maxperry/photometrypipeline/blob/master/photopipe/reduction/auto/autoproc_steps.py#L930).
+3. See autoproc_depend.py at [line 930](https://github.com/maxperry/photometrypipeline/blob/master/photopipe/reduction/auto/autoproc_depend.py#L930).
 
  ```python                        
 head   = pf.getheader(outfl)
@@ -273,7 +273,7 @@ apd.findsexobj(outfl, 3.0, pipevar, pix=pixscl, aperture=cpsfdi, wtimage=outwt, 
 
 ####Usage of [get_SEDs.py](code/photometry/dependencies/get_SEDs.py)
 
-See autoproc_depend.py at [line 805](https://github.com/maxperry/photometrypipeline/blob/master/photopipe/reduction/auto/autoproc_steps.py#805).
+See autoproc_depend.py at [line 805](https://github.com/maxperry/photometrypipeline/blob/master/photopipe/reduction/auto/autoproc_depend.py#805).
 
 ```python
 # If custom catalog not provided, catalog doesn't include filter, or 
@@ -288,7 +288,7 @@ if nocustomcat:
 
 ####Usage of SWarp
 
-See autoproc_depend.py at [line 903](https://github.com/maxperry/photometrypipeline/blob/master/photopipe/reduction/auto/autoproc_steps.py#903).
+See autoproc_depend.py at [line 903](https://github.com/maxperry/photometrypipeline/blob/master/photopipe/reduction/auto/autoproc_depend.py#903).
 
 ```python
 stackcmd = pipevar['swarpcommand']
@@ -312,13 +312,13 @@ stackcmd = stackcmd + ' -SUBTRACT_BACK N -WRITE_XML N -IMAGEOUT_NAME ' +\
 
 ####Usage of [autoproc_depend.calc_zpt](https://github.com/maxperry/photometrypipeline/wiki/autoproc_depend.py#calc_zpt)
 
-1. See autoproc_depend.py at [line 839](https://github.com/maxperry/photometrypipeline/blob/master/photopipe/reduction/auto/autoproc_steps.py#839).
+1. See autoproc_depend.py at [line 839](https://github.com/maxperry/photometrypipeline/blob/master/photopipe/reduction/auto/autoproc_depend.py#839).
 
  ```python
 zpt, scats, rmss = apd.calc_zpt(np.array([refmag]), np.array([obskpm]), np.array([obswts]), sigma=3.0)
 ```
 
-2. See autoproc_depend.py at [line 1029](https://github.com/maxperry/photometrypipeline/blob/master/photopipe/reduction/auto/autoproc_steps.py#1029).
+2. See autoproc_depend.py at [line 1029](https://github.com/maxperry/photometrypipeline/blob/master/photopipe/reduction/auto/autoproc_depend.py#1029).
 
  ```python
 czpts, cscats, crmss = apd.calc_zpt(np.array([refmag]), np.array([obskpm]), 
