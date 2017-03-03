@@ -5,3 +5,7 @@
   * [autoproc.py](https://github.com/maxperry/photometrypipeline/wiki/autoproc.py)
   * [autoproc_steps.py](https://github.com/maxperry/photometrypipeline/wiki/autoproc_steps.py)
   * [autoproc_depend.py](https://github.com/maxperry/photometrypipeline/wiki/autoproc_depend.py)
+* [Photometry Reference](https://github.com/maxperry/photometrypipeline/wiki/Photometry-Reference)
+  * [autoredux.py](https://github.com/maxperry/photometrypipeline/wiki/Photometry-Reference#autoredux)
+  * [photom.py](https://github.com/maxperry/photometrypipeline/wiki/Photometry-Reference#photom)
+  * [plotphotom.py](https://github.com/maxperry/photometrypipeline/wiki/Photometry-Reference#plotphotom)
