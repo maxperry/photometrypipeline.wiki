@@ -9,3 +9,4 @@
   * [autoredux.py](https://github.com/maxperry/photometrypipeline/wiki/Photometry-Reference#autoredux)
   * [photom.py](https://github.com/maxperry/photometrypipeline/wiki/Photometry-Reference#photom)
   * [plotphotom.py](https://github.com/maxperry/photometrypipeline/wiki/Photometry-Reference#plotphotom)
+  * [printhtml.py](https://github.com/maxperry/photometrypipeline/wiki/Photometry-Reference#printhtml)
