@@ -4,3 +4,4 @@
   * [preproc.py](https://github.com/maxperry/photometrypipeline/wiki/preproc.py)
   * [autoproc.py](https://github.com/maxperry/photometrypipeline/wiki/autoproc.py)
   * [autoproc_steps.py](https://github.com/maxperry/photometrypipeline/wiki/autoproc_steps.py)
+  * [autoproc_depend.py](https://github.com/maxperry/photometrypipeline/wiki/autoproc_depend.py)
