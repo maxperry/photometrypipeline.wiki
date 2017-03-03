@@ -18,3 +18,17 @@ Below is a list of all functions that are part of the reduction module, grouped 
   * [autopipecrcleanim](https://github.com/maxperry/photometrypipeline/wiki/autoproc_steps.py#autopipecrcleanim) - remove cosmic rays.
   * [autopipeastrometry](https://github.com/maxperry/photometrypipeline/wiki/autoproc_steps.py#autopipeastrometry) - calculate astrometry of image files to fix WCS coordinates.
   * [autopipestack](https://github.com/maxperry/photometrypipeline/wiki/autoproc_steps.py#autopipestack) - create flux scale and stack images with SWarp.
+
+* [autoproc_depend.py](https://github.com/maxperry/photometrypipeline/wiki/autoproc_depend.py) - **reduction processing dependencies**.
+  * [pipeprepare](https://github.com/maxperry/photometrypipeline/wiki/autoproc_depend.py#piprepare) - Normalize header keywords in FITS files.
+  * [flatpipeproc](https://github.com/maxperry/photometrypipeline/wiki/autoproc_depend.py#flatpipeproc) - Check if flat is same size as data, then divide for correct filter.
+  * [skypipecombine](https://github.com/maxperry/photometrypipeline/wiki/autoproc_depend.py#skypipecombine) - Create sigma clipped median sky flat.
+  * [skypipeproc](https://github.com/maxperry/photometrypipeline/wiki/autoproc_depend.py#skypipeproc) - Subtract sky flat from data, then subtract median of that from remaining data. 
+  * [cosmiczap](https://github.com/maxperry/photometrypipeline/wiki/autoproc_depend.py#cosmiczap) - Remove cosmic rays using Laplacian cosmic ray identification written in `cosmics.py`.
+  * [astrometry](https://github.com/maxperry/photometrypipeline/wiki/autoproc_depend.py#astrometry) - Run `sextractor` and `scamp` to refine astrometric solution.
+  * [findsexobj](https://github.com/maxperry/photometrypipeline/wiki/autoproc_depend.py#findsexobj) - Find `sextractor` objects with optional inputs. Estimates seeing from stars found.  
+  * [calc_zpt](https://github.com/maxperry/photometrypipeline/wiki/autoproc_depend.py#calc_zpt) - Find zeropoint using robust scatter.
+  * [robust_scat](#robust_scat) - Calculate robust scatter and set the weight of those above this limit to 0.
+  * [medclip](https://github.com/maxperry/photometrypipeline/wiki/autoproc_depend.py#medclip) - Median iterative sigma-clipping.
+  * [medclip2d](https://github.com/maxperry/photometrypipeline/wiki/autoproc_depend.py#medclip2d) - Median iterative sigma-clipping over 2d array.
+  * [identify_matches](https://github.com/maxperry/photometrypipeline/wiki/autoproc_depend.py#identify_matches) - Use a kd-tree (3d) to match two lists of stars, using full spherical coordinate distances.
