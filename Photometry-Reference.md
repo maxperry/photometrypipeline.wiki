@@ -11,7 +11,10 @@ Below is a list of all functions that are part of the photometry module.
 ##photom
 [<>](https://github.com/maxperry/photometrypipeline/blob/master/photopipe/photometry/photom.py "Source") **photom**(<i>[prefchar='coadd']</i>)
 
-Creates a stacked image with all filters (saved to `multicolor.fits` and `multicolor.weight.fits`). Crops all of the filter images and combined image to the same size and coordinates `(file).ref.multi.fits`. Then finds sources using the master combined image, and calculates the magnitude based on just the filtered images (with weight file using `sextractor`.  Saves new `sextractor` values to `fluxes_(FILTER).txt`. Calculates absolute magnitude errors based on `fluxes_(FILTER).txt` and keyword in file for absolute zeropoint RMS. Saves final magnitudes to `finalphot(FILTER).am`.
+1. Creates a stacked image with all filters (saved to `multicolor.fits` and `multicolor.weight.fits`). 
+2. Crops all of the filter images and combined image to the same size and coordinates `(file).ref.multi.fits`. 
+3. Then finds sources using the master combined image, and calculates the magnitude based on just the filtered images (with weight file using `sextractor`.  Saves new `sextractor` values to `fluxes_(FILTER).txt`.
+4. Calculates absolute magnitude errors based on `fluxes_(FILTER).txt` and keyword in file for absolute zeropoint RMS. Saves final magnitudes to `finalphot(FILTER).am`.
 
 ####Params
 
