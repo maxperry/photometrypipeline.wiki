@@ -89,7 +89,7 @@ Subtracts sky flat from data and then subtracts median of that from remaining da
 ##cosmiczap
 [<>](https://github.com/maxperry/photometrypipeline/blob/master/photopipe/reduction/auto/autoproc_depend.py#L534 "Source") **cosmiczap**(<i>filename, outname, [sigclip=6.0, maxiter=3, verbose=True]</i>)
 
-Removes cosmic rays using Laplacian cosmic ray identification written in [cosmics.py]().  
+Removes cosmic rays using Laplacian cosmic ray identification written in [cosmics.py](https://github.com/maxperry/photometrypipeline/blob/master/photopipe/reduction/auto/cosmics.py).  
 
 ####Params
 
